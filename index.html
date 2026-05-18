@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday Andik</title>
+  <meta name="description" content="Eine cleane responsive Happy-Birthday-Website für Andik." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="hero" aria-label="Geburtstagsgruß">
+      <div class="badge">Heute wird gefeiert</div>
+
+      <h1>
+        Happy Birthday<br>
+        <span>Andik</span>
+      </h1>
+
+      <p class="subtitle">Du alte Fleischpeitsche.</p>
+
+      <div class="card">
+        <p>
+          Alles Gute zum Geburtstag. Bleib laut, bleib wild, bleib genau so unangenehm sympathisch wie du bist.
+        </p>
+      </div>
+
+      <div class="actions">
+        <button id="partyButton" type="button">Konfetti starten</button>
+        <a href="#message">Gruß lesen</a>
+      </div>
+    </section>
+
+    <section id="message" class="message" aria-label="Geburtstagsnachricht">
+      <h2>Für Andik</h2>
+      <p>
+        Ein neues Jahr, ein neuer Level, dieselbe Legende. Heute gehört dir die Bühne, der Kuchen und mindestens eine sehr fragwürdige Rede.
+      </p>
+    </section>
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
